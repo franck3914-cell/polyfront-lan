@@ -1,0 +1,14 @@
+{
+  "app": "polyfront",
+  "version": "1.2.0",
+  "build": 3,
+  "contentHash": "e319a30b9450",
+  "updatedAt": 1798656289803,
+  "fileCount": 49,
+  "otaAsset": "polyfront-ota.json",
+  "apkAsset": "PolyfrontLAN.apk",
+  "exeAsset": "PolyfrontLAN.exe",
+  "otaUrl": "https://github.com/franck3914-cell/polyfront-lan/releases/latest/download/polyfront-ota.json",
+  "apkUrl": "https://github.com/franck3914-cell/polyfront-lan/releases/latest/download/PolyfrontLAN.apk",
+  "exeUrl": "https://github.com/franck3914-cell/polyfront-lan/releases/latest/download/PolyfrontLAN.exe"
+}
