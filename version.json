@@ -1,9 +1,9 @@
 {
   "app": "polyfront",
-  "version": "1.2.0",
-  "build": 3,
-  "contentHash": "e319a30b9450",
-  "updatedAt": 1798656289803,
+  "version": "1.2.1",
+  "build": 4,
+  "contentHash": "5052d32a88ba",
+  "updatedAt": 1798656993590,
   "fileCount": 49,
   "otaAsset": "polyfront-ota.json",
   "apkAsset": "PolyfrontLAN.apk",
